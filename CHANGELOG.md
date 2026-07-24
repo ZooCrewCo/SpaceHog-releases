@@ -3,6 +3,11 @@
 All notable changes to SpaceHog are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.0] - 2026-07-07
+
+### Added
+- Right-click context menu: **Copy path** copies a drive or folder's full filesystem path to the clipboard
+
 ## [1.0.7] - 2026-06-13
 
 ### Fixed
